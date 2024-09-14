@@ -24,3 +24,14 @@ Verá que seguiremos ese enfoque con bastante frecuencia y colocaremos esa lógi
 
 ![folder components & app.js](https://github.com/toviddfrei/reacttemplate/blob/main/src/components/react-folder-componets-file-app.png)
 
+El término técnico para esto en React es que este será el **componente principal** de todos los demás componentes que tengamos. El resto serán los **componentes secundarios** de este componente de la aplicación.
+
+Veremos a qué nos referimos cuando decimos **"Aplicación" y "Componente de extensión", qué nos permite hacer y qué es una función de renderizado.**
+
+Por ahora, solo debes saber que estos **son elementos que están integrados en React y que nos permiten representar elementos en la página.**
+
+**Luego tenemos nuestro directorio de estilos.**
+
+El directorio de estilos es donde podremos colocar nuestro Scss y nuestro estilo CSS. Por lo tanto, la apariencia de nuestra aplicación se almacenará dentro de este directorio. Ahora bien, React es increíblemente flexible en lo que respecta a los estilos. Tienes la capacidad de implementar estilos de la manera que lo haremos colocándolos dentro de los archivos CSS.
+
+**archivo bootstrap.js**
