@@ -3,7 +3,7 @@
 ## [Creación de proyectos de cartera de React](https://github.com/toviddfrei/reacttemplate/wiki/Creaci%C3%B3n-de-proyectos-de-cartera-de-React)
 ## [Agregar, eliminar y administrar módulos de nodo en un proyecto de React](https://github.com/toviddfrei/reacttemplate/wiki/Agregar,-eliminar-y-administrar-m%C3%B3dulos-de-nodo-en-un-proyecto-de-React)
 ## [Analizando el directorio src en una aplicación React](https://github.com/toviddfrei/reacttemplate/wiki/Analizando-el-directorio-src-en-una-aplicaci%C3%B3n-React)
-## [Descripción general del directorio estático en una aplicación React]()
+## [Descripción general del directorio estático en una aplicación React](https://github.com/toviddfrei/reacttemplate/wiki/Descripci%C3%B3n-general-del-directorio-est%C3%A1tico-en-una-aplicaci%C3%B3n-React)
 
 ## Descripción general del papel de Webpack en React
 ## ¿Qué es Babel?
