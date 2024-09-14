@@ -15,3 +15,5 @@ El favicon es el pequeño icono que se encuentra en la parte superior de los nav
 **Y eso es realmente todo lo que es una aplicación React**. O, debería decir, ese es el punto de entrada para ello, por lo que, **siempre que alguien acceda a tu aplicación, comenzará por ir a este archivo HTML de índice.**
 
 **Ahora no se darán cuenta de eso porque React es tan bueno en poder capturar al usuario que ingresa. Entonces, cuando ingresan, todo lo que técnicamente se les dará es este pequeño div vacío. Y luego, lo que hace React es interceptarlo y luego comienza a deslizar dinámicamente los datos aquí mismo. Y así es como los usuarios pueden ver todo el contenido, así es como pueden acceder a formularios, páginas, cualquier cosa por el estilo.**
+
+![file index.html]()
