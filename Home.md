@@ -2,8 +2,7 @@
 ## [Cómo generar un proyecto React con el módulo Project Builder](https://github.com/toviddfrei/reacttemplate/wiki/C%C3%B3mo-generar-un-proyecto-React-con-el-m%C3%B3dulo-Project-Builder)
 ## [Creación de proyectos de cartera de React](https://github.com/toviddfrei/reacttemplate/wiki/Creaci%C3%B3n-de-proyectos-de-cartera-de-React)
 ## [Agregar, eliminar y administrar módulos de nodo en un proyecto de React](https://github.com/toviddfrei/reacttemplate/wiki/Agregar,-eliminar-y-administrar-m%C3%B3dulos-de-nodo-en-un-proyecto-de-React)
-## Forma adicional de instalar dependencias en una aplicación React
-## Analizando el directorio src en una aplicación React
+## [Analizando el directorio src en una aplicación React]()
 ## Descripción general del directorio estático en una aplicación React
 ## Descripción general del papel de Webpack en React
 ## ¿Qué es Babel?
