@@ -1,7 +1,4 @@
 ## [Descripción general de la arquitectura de React](https://github.com/toviddfrei/reacttemplate/wiki/Descripci%C3%B3n-general-de-la-arquitectura-de-React)
-## Cómo instalar Node y NPM en una Mac
-## Descripción general del editor de texto para el desarrollo de React
-## Cómo instalar Node y NPM en una PC
 ## Cómo generar un proyecto React con el módulo Project Builder
 ## Corrección de extensión de formato de código VS
 ## Cómo instalar y configurar Git para el control de versiones de código fuente
