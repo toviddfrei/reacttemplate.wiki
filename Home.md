@@ -1,4 +1,4 @@
-## Descripción general de la arquitectura de reacción
+## [Descripción general de la arquitectura de reacción](Descripción general de la arquitectura de reacción])
 ## Cómo instalar Node y NPM en una Mac
 ## Descripción general del editor de texto para el desarrollo de React
 ## Cómo instalar Node y NPM en una PC
