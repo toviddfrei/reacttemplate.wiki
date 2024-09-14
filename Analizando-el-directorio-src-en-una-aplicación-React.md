@@ -20,4 +20,7 @@ Esto significa que tenemos **la capacidad de crear una aplicación pieza por pie
 
 Verá que **hacemos cosas como crear un componente solo para una pequeña alerta en una página o un componente que es solo un botón**. Todos tendrán sus propias funciones. **La razón por la que hacemos eso es porque hace que sea mucho más fácil crear un componente, un elemento en la página o una pieza de funcionalidad y luego compartirlo en toda la aplicación.**
 
-Verá que seguiremos ese enfoque con bastante frecuencia y colocaremos esa lógica dentro de este directorio de componentes. Ahora, la plantilla que tiene aquí solo tiene un único componente llamado componente de aplicación. Este es muy importante para nuestra aplicación porque todos los demás componentes estarán anidados dentro de este componente de aplicación**.
+Verá que seguiremos ese enfoque con bastante frecuencia y colocaremos esa lógica dentro de este directorio de componentes. Ahora, la plantilla que tiene aquí solo tiene un único componente llamado componente de aplicación. **Este es muy importante para nuestra aplicación porque todos los demás componentes estarán anidados dentro de este componente de aplicación**.
+
+![folder components & app.js](https://github.com/toviddfrei/reacttemplate/blob/main/src/components/react-folder-componets-file-app.png)
+
