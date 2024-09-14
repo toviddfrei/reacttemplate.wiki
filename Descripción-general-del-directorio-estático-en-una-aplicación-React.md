@@ -18,3 +18,8 @@ El favicon es el pequeño icono que se encuentra en la parte superior de los nav
 
 ![file index.html](https://github.com/toviddfrei/reacttemplate/blob/main/src/components/react-file-index.png)
 
+**Ahora bien, con React**, la forma en que funciona es que técnicamente solo tienes una sola página o un solo documento y luego React hace el trabajo. Y esto también se aplica a otras aplicaciones de JavaScript como Vue o Angular o cualquier otro framework. **Y entonces toman el documento único y luego simplemente aprovechan JavaScript para introducir y extraer cualquiera de los estilos de datos, componentes, cualquier cosa similar. Y eso lo hace bastante bueno porque solo tienes que lidiar con este único archivo html.**
+
+**Este contenido proviene del componente, en realidad está en el archivo HTML de índice.** Lo cambiaré porque es lo que me gustaría tener. También puedes cambiarlo dinámicamente en la aplicación, pero **es bueno tener una etiqueta de título inicial para tu documento, porque es lo primero que verán los usuarios y también es lo que se pasa a lugares como Facebook o Twitter.**
+
+**En resumen**, lo que cubrimos en esta guía es que repasamos los diferentes elementos asociados con la carpeta estática dentro de una aplicación React. **Te permite tener activos, tus faviconos y, lo más importante, todo el punto de entrada para tu aplicación, que es tu archivo index.html.**
