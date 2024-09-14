@@ -23,7 +23,7 @@ Entonces, seleccione el primero, **react-bootstrap**, y luego le pedirá el nomb
 
 **Y lo que hay dentro de ahí es la lista completa de dependencias. Siempre que lo ejecute npm install, buscará todas las dependencias en el registro de npm y las colocará dentro de este directorio para poder llamarlas cuando lo necesite.**
 
-Y por ultimo tenemos que poner en marcha nuestro servidor con nuestro nuevo proyecto React con el comando **npm start**.
+Y por último tenemos que poner en marcha nuestro servidor con nuestro nuevo proyecto React con el comando **npm start**.
 
 
 
