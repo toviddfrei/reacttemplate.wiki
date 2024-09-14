@@ -1,5 +1,5 @@
 ## [Descripción general de la arquitectura de React](https://github.com/toviddfrei/reacttemplate/wiki/Descripci%C3%B3n-general-de-la-arquitectura-de-React)
-## Cómo generar un proyecto React con el módulo Project Builder
+## [Cómo generar un proyecto React con el módulo Project Builder](https://github.com/toviddfrei/reacttemplate/wiki/C%C3%B3mo-generar-un-proyecto-React-con-el-m%C3%B3dulo-Project-Builder)
 ## Corrección de extensión de formato de código VS
 ## Cómo instalar y configurar Git para el control de versiones de código fuente
 ## Cómo revisar el material del curso de React y el flujo de trabajo UI/UX
