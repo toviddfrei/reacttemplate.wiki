@@ -35,3 +35,11 @@ Por ahora, solo debes saber que estos **son elementos que están integrados en R
 El directorio de estilos es donde podremos colocar nuestro Scss y nuestro estilo CSS. Por lo tanto, la apariencia de nuestra aplicación se almacenará dentro de este directorio. Ahora bien, React es increíblemente flexible en lo que respecta a los estilos. Tienes la capacidad de implementar estilos de la manera que lo haremos colocándolos dentro de los archivos CSS.
 
 **archivo bootstrap.js**
+
+**El ecosistema de React y la forma en que se pueden crear aplicaciones React son muy flexibles.**
+
+Técnicamente React ni siquiera se considera un marco de trabajo. **Es más bien una biblioteca de JavaScript que permite implementar la capacidad de crear aplicaciones, representar elementos en la página y administrar el estado de React.**
+
+**Lo que utilizamos con Bootstrap es que este es el punto de partida de la aplicación. Es como el punto de entrada para todo lo que vamos a desarrollar.**
+
+Puedes ver que **importamos React, aquí es donde tenemos nuestras otras importaciones de Redux**, que veremos más adelante. Tenemos nuestra importación de enrutador y también puedes notar que estamos importando nuestro componente de aplicación. **Es el mismo que acabamos de ver y veremos cómo puedes importar archivos directos más adelante un poco más, pero por ahora puedes ver que importamos la aplicación y luego pasamos la ruta a ese archivo de aplicación.**
