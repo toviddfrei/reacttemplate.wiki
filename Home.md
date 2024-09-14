@@ -1,4 +1,4 @@
-## [Descripción general de la arquitectura de reacción](https://github.com/toviddfrei/reacttemplate/wiki/Descripci%C3%B3n-general-de-la-arquitectura-de-reacci%C3%B3n)
+## [Descripción general de la arquitectura de reacción](https://github.com/toviddfrei/reacttemplate/wiki/Descripci%C3%B3n-general-de-la-arquitectura-de-React)
 ## Cómo instalar Node y NPM en una Mac
 ## Descripción general del editor de texto para el desarrollo de React
 ## Cómo instalar Node y NPM en una PC
