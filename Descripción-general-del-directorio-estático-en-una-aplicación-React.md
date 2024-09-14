@@ -1,1 +1,1 @@
-![folder react static](react-folder-static.png)
+![folder react static](https://github.com/toviddfrei/reacttemplate/blob/main/src/components/react-folder-static.png)
