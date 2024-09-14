@@ -1,0 +1,1 @@
+#### Descripción general de la arquitectura de reacción
