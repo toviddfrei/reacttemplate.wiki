@@ -43,3 +43,5 @@ Técnicamente React ni siquiera se considera un marco de trabajo. **Es más bien
 **Lo que utilizamos con Bootstrap es que este es el punto de partida de la aplicación. Es como el punto de entrada para todo lo que vamos a desarrollar.**
 
 Puedes ver que **importamos React, aquí es donde tenemos nuestras otras importaciones de Redux**, que veremos más adelante. Tenemos nuestra importación de enrutador y también puedes notar que estamos importando nuestro componente de aplicación. **Es el mismo que acabamos de ver y veremos cómo puedes importar archivos directos más adelante un poco más, pero por ahora puedes ver que importamos la aplicación y luego pasamos la ruta a ese archivo de aplicación.**
+
+![file bootstrap.js](https://github.com/toviddfrei/reacttemplate/blob/main/src/components/react-file-bootstrap.png)
