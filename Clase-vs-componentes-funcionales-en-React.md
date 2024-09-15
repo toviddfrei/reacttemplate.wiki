@@ -38,3 +38,4 @@ Ahora, dentro de aquí, ahora podemos llamar a esto, así que diré elemento de 
 import PortfolioItem from "./portfolio-item";
 ```
 
+**Un componente funcional tiene mucha menos funcionalidad.** Por lo tanto, habrá todo tipo de cosas diferentes que un componente basado en clases puede hacer que uno funcional no puede. Por lo tanto, puedo agregar algunos comentarios aquí, pero no vamos a entrar en detalles todavía porque habrá guías completas dedicadas a ellos. Pero por ahora, **con la forma en que funciona React, si desea utilizar el estado, entonces necesita utilizar un componente basado en clases. Un estado actualmente no funcionará dentro de un componente funcional.**
