@@ -45,3 +45,11 @@ import React, { Component } from 'react';
 ```
 
 **Entonces, lo que estamos haciendo es decir: "Quiero que mires dentro del directorio de módulos del nodo, quiero que tomes React y luego, quiero importar la biblioteca de React y, en este caso, también queremos importar el componente"**.
+
+Las llaves que encierran a Component significan, que son lo que debes hacer cuando seleccionas específicamente una biblioteca que no se ha exportado de forma predeterminada.
+
+```javascript
+export default class App extends Component {
+```
+
+**Solo debes saber que es algo similar a lo que tenemos aquí, ¿Ves dónde dice "Exportar aplicación de clase predeterminada"?**
