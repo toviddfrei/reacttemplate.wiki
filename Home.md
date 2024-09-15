@@ -17,7 +17,9 @@
 ## [Cómo anular los puertos del servidor en React](https://github.com/toviddfrei/reacttemplate/wiki/C%C3%B3mo-anular-los-puertos-del-servidor-en-React)
 
 ## [Descripción general del archivo package.json en una aplicación React](https://github.com/toviddfrei/reacttemplate/wiki/Descripci%C3%B3n-general-del-archivo-package.json-en-una-aplicaci%C3%B3n-React)
-## Diferencia entre los archivos package.json y package-lock.json en una aplicación React
+
+## [Diferencia entre los archivos package.json y package-lock.json en una aplicación React](https://github.com/toviddfrei/reacttemplate/wiki/Diferencia-entre-los-archivos-package.json-y-package%E2%80%90lock.json-en-una-aplicaci%C3%B3n-React)
+
 ## Descripción general de los archivos Procfile, Readme y Server JS
 ## Enviar el código de la aplicación a GitHub
 ## Introducción a los componentes de React
