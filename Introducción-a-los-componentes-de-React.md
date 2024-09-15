@@ -54,7 +54,7 @@ export default class App extends Component {
 
 **Solo debes saber que es algo similar a lo que tenemos aquí, ¿Ves dónde dice "Exportar aplicación de clase predeterminada"?**
 
-```javacript
+```javascript
 
 // file : bootstrap.js
 
