@@ -37,3 +37,4 @@ Ahora, dentro de aquí, ahora podemos llamar a esto, así que diré elemento de 
 
 import PortfolioItem from "./portfolio-item";
 ```
+
