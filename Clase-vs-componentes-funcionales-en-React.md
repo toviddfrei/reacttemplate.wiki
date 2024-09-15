@@ -27,5 +27,13 @@ export default function() {
 }
 ```
 
+Bien, ahora lo que podemos hacer es importar este elemento de la cartera dentro de nuestro contenedor. Diré "importar" y quiero llamar a este elemento de la cartera desde y, como estamos en el mismo directorio, podemos decir "punto", lo que significa que quiero que comiences en este directorio/elemento de la cartera y presiones "guardar".
 
+Ahora, dentro de aquí, ahora podemos llamar a esto, así que diré elemento de cartera, asegúrese de cerrar con una barra invertida y un signo mayor que, presione guardar, y ahora si regresa aquí puede ver que tiene nuestro elemento de cartera.
 
+```javascript
+
+// file : portfolio-container.js
+
+import PortfolioItem from "./portfolio-item";
+```
