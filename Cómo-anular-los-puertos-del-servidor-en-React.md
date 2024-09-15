@@ -10,6 +10,6 @@ Un enfoque muy común es crear uno de muestra, que no contenga todos los element
 
 Tenemos una regla de servidor de desarrollo aquí y decimos que queremos usar un host específico y luego un puerto. Entonces, esto simplemente será algo que usaremos en nuestra máquina local y es un valor de configuración. **Entonces, si quisieras echar un vistazo a lo que hace esto, si abres, dev.config.js verás que tenemos esta variable de entorno.**
 
-Una herramienta util en Visual Studio code, es Ctrl + F, te muestra todas las coincidencias en los distintos archivos, podemos utilizarla para ver donde estan ubicado los distintos elementos.
+Una herramienta útil en Visual Studio code, es Ctrl + F, te muestra todas las coincidencias en los distintos archivos, podemos utilizarla para ver donde están ubicados los distintos elementos.
 
-A parte de la anotación anterior, y terminando este tema, vemos que los elementos que estan reflejados en env.js son procesados por los ficheros de configuración en este caso el dev.config.js, y nos permite modificar el puerto por defecto, modificando el file, 
+Aparte de la anotación anterior, y terminando este tema, vemos que los elementos que están reflejados en env.js son procesados por los ficheros de configuración en este caso el dev.config.js, y nos permite modificar el puerto por defecto, modificando el file env.js modificamos el puerto local donde nuestro servidor de desarrollo se ejecutara. 
