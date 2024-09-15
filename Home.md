@@ -20,7 +20,8 @@
 
 ## [Diferencia entre los archivos package.json y package-lock.json en una aplicación React](https://github.com/toviddfrei/reacttemplate/wiki/Diferencia-entre-los-archivos-package.json-y-package%E2%80%90lock.json-en-una-aplicaci%C3%B3n-React)
 
-## Descripción general de los archivos Procfile, Readme y Server JS
+## [Descripción general de los archivos Procfile, Readme y Server JS](https://github.com/toviddfrei/reacttemplate/wiki/Descripci%C3%B3n-general-de-los-archivos-Procfile,-Readme-y-Server-JS)
+
 ## Enviar el código de la aplicación a GitHub
 ## Introducción a los componentes de React
 ## Clase vs componentes funcionales en React
