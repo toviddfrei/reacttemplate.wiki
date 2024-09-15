@@ -10,13 +10,16 @@ No podemos incluir todo lo relacionado con los componentes en un solo video, eso
 
 **Recuerda, el comando para eso es npm run start, que ejecutará tu servidor.**
 
-Entonces, vamos a realizar prácticamente todo nuestro trabajo, durante casi todo el resto del curso, en este directorio SRC. Si lo abro, pueden ver que tenemos esta lista de componentes y, dentro de ella, tenemos un archivo llamado app.
+Entonces, vamos a realizar prácticamente todo nuestro trabajo, durante casi todo el resto del curso, en este directorio SRC. Si lo abro, pueden ver que tenemos esta lista de componentes y, dentro de ella, tenemos un archivo llamado app.js.
 
 **Ahora, ya hemos visto esto, pero ahora profundicemos un poco más en qué es un componente React, porque al final del día, todos los componentes que vamos a construir a lo largo de este curso, estarán anidados dentro de este componente de aplicación.**
 
-app.js
+
 
 ```javascript
+
+//file name = app.js
+
 import React, { Component } from 'react';
 import moment from "moment";
 
