@@ -54,6 +54,8 @@ export default class App extends Component {
 
 **Solo debes saber que es algo similar a lo que tenemos aquí, ¿Ves dónde dice "Exportar aplicación de clase predeterminada"?**
 
+Entonces, tenemos esta **class App que extends component**. Esto es Vanilla Javascript, lo que dice es que existe esta biblioteca de componentes que tiene React. Si ingresas al código fuente de React, encontrarás una clase llamada Component, **y lo que estamos haciendo es decir: "Quiero que incluyas todo el comportamiento, los datos, todas esas cosas que tienes dentro de Component, y quiero usarlas, quiero usarlas dentro de esta ClassApp".** Así es como funciona la programación orientada a objetos, estamos extendiendo la funcionalidad de Component para nuestra aplicación específica Component aquí.
+
 ```javascript
 
 // file : bootstrap.js
@@ -91,3 +93,11 @@ Bueno, esto significa que hay otro archivo, y de hecho, si quieres verlo, está 
 **Y observe que no usamos llaves, y la razón es que, siempre que tenga una exportación predeterminada, eso significa que técnicamente puede llamarla como quiera. Simplemente está extrayendo el archivo y está tratando todo el archivo como una biblioteca, y luego puede llamarlo como quiera.**
 
 **Por lo tanto, cada vez que uses estas llaves, sería como decir: "Quiero simplemente exportar ClassApp, no el valor predeterminado". Entonces debes ser muy específico, debes colocar las llaves y debes nombrarlo.**
+
+A veces, notarás que **solo importamos React, otras veces importamos React y Component.**
+
+**La diferencia es cuando queremos usar un componente de clase, en comparación con lo que se llama un componente de presentación o funcional.**
+
+**Volviendo al file app.js**
+
+**Entonces, eso es lo que tenemos, no hay muchos elementos que necesites para tener un componente. Si estás usando un componente de clase, necesitas tener este método de render aquí, y como puedes ver, esta es una función. Entonces, estamos diciendo "render" y luego no estamos pasando ningún argumento, y luego, dentro de render tienes que tener una declaración de retorno, y esta declaración de retorno es lo que devuelve lo que se muestra en la página.**
