@@ -22,8 +22,8 @@
 
 ## [Descripción general de los archivos Procfile, Readme y Server JS](https://github.com/toviddfrei/reacttemplate/wiki/Descripci%C3%B3n-general-de-los-archivos-Procfile,-Readme-y-Server-JS)
 
-## Enviar el código de la aplicación a GitHub
 ## Introducción a los componentes de React
+
 ## Clase vs componentes funcionales en React
 ## Descripción general del constructor de reacción
 ## Funciones personalizadas en React y uso de Map para recorrer datos
