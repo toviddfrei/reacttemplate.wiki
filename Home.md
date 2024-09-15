@@ -24,7 +24,8 @@
 
 ## [Introducción a los componentes de React](https://github.com/toviddfrei/reacttemplate/wiki/Introducci%C3%B3n-a-los-componentes-de-React)
 
-## Clase vs componentes funcionales en React
+## [Clase vs componentes funcionales en React](https://github.com/toviddfrei/reacttemplate/wiki/Clase-vs-componentes-funcionales-en-React)
+
 ## Descripción general del constructor de reacción
 ## Funciones personalizadas en React y uso de Map para recorrer datos
 ## Descripción general de los accesorios en React
