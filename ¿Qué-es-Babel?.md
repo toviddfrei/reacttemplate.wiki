@@ -22,3 +22,6 @@ Entonces, **¿qué significa eso? Bueno, lo que significa es que existen todo ti
 
 [Desestructuración en javascript](https://github.com/toviddfrei/javascript/wiki/Javascript-destructuring)
 
+**En este entorno, env es la abreviatura de environment** y luego React.
+
+Y eso es todo lo que realmente estamos haciendo, es como si estuviéramos seleccionando ajustes preestablecidos aquí y cuando los agregamos a nuestro archivo .babelrc, eso es exactamente lo que estamos haciendo, estamos enumerando cómo queremos que se convierta nuestro código JavaScript.
