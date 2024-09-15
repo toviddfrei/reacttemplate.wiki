@@ -127,3 +127,21 @@ Y si haces referencia a la función anterior, lo que hacemos ahora es que necesi
 
 Entonces, voy a decir, regresa aquí, y ahora **podemos poner lo que se verá como código HTML, en realidad es JavaScript. Y hay un nombre específico para eso, se llama JSX, y esa es una de las herramientas que usarás mucho en este curso. Por ahora, puedes pensar en ello como HTML, y vamos a tener una guía completa dedicada a JSX.**
 
+**Entonces, tenemos nuestra aplicación apareciendo. Entonces, lo que podemos hacer es llamar a este Componente, podemos importarlo y luego llamarlo directamente desde nuestro componente de aplicación. Entonces, voy a bajar aquí, y la convención dentro de React, y realmente todo JavaScript es que quieres separar tus importaciones, y entonces, cualquier cosa que se importe desde una biblioteca, o desde React, entonces mantenlas en la parte superior, y luego cualquier otra cosa que se importe desde tu propia aplicación, entonces mantenlas separadas y mantenlas juntas.**
+
+```javascript
+
+// file : app.js
+
+import PortfolioContainer from './portfolio/portfolio-container';
+```
+
+**Aquí puedo decir, importar PortfolioContainer desde, y ahora, no puedo decir simplemente portfolio-container, y la razón es que si recuerdas cuando repasamos todos los archivos, dije que cuando estás importando, y estás importando desde un módulo de nodo, ahí es cuando puedes simplemente pasar el nombre del módulo de nodo, pero si estás importando algo que has creado desde tu propio archivo, entonces lo que necesitas hacer es pasar la ruta real para ese archivo.**
+
+**Repasemos rápidamente esos pasos. Primero tenemos que importar React, luego, en este caso, como estamos creando lo que se llama una clase Component, también tenemos que abrir Component, que va entre llaves. Luego, desde allí, creamos, exportamos y definimos una clase. Entonces, le damos el nombre a la clase, que extiende Component, lo que significa que incluye todas las cosas interesantes de React. Así es como nuestra aplicación y todos nuestros componentes tendrán acceso a React.**
+
+**Luego, necesitamos llamar a una declaración de renderizado y luego devolver algo de JSX, que se parece mucho a HTML, y luego, desde allí, llamamos a ese componente desde cualquier otro lugar de la aplicación. Entonces, si tuviera que crear tres de estos, si tuviera que llamar a tres de estos y presionar guardar, ahora puede ver que tenemos tres de estos.**
+
+**Con suerte, esto comienza a darle una pequeña idea de cuán poderosa es la arquitectura basada en componentes, porque en lugar de tener que simplemente escribir HTML en su aplicación y luego crear todos estos archivos diferentes y estas vistas diferentes, lo que puede hacer es encapsular y pensar en su aplicación en pequeños fragmentos, y luego puede reutilizarlos en lo que necesite.**
+
+**Por lo tanto, si desea tener un componente de botón, puede crear un componente que sea tan pequeño como un botón. Si desea un campo de formulario, un componente de imagen, algo similar, puede crearlos y luego reutilizarlos, tal como lo hicimos aquí.**
