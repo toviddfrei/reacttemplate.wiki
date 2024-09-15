@@ -39,3 +39,14 @@ import PortfolioItem from "./portfolio-item";
 ```
 
 **Un componente funcional tiene mucha menos funcionalidad.** Por lo tanto, habrá todo tipo de cosas diferentes que un componente basado en clases puede hacer que uno funcional no puede. Por lo tanto, puedo agregar algunos comentarios aquí, pero no vamos a entrar en detalles todavía porque habrá guías completas dedicadas a ellos. Pero por ahora, **con la forma en que funciona React, si desea utilizar el estado, entonces necesita utilizar un componente basado en clases. Un estado actualmente no funcionará dentro de un componente funcional.**
+
+**Pero por ahora, si quieres usar el estado o lo que se denomina ganchos de ciclo de vida, que vamos a analizar en detalle, son dos herramientas muy potentes. Te ayudan a trabajar con eventos y a administrar datos dentro de un componente. Si quieres hacer eso, necesitas usar un componente basado en clases. Si simplemente quieres renderizar algún contenido, entonces un componente funcional es el camino a seguir.**
+
+**Ahora bien, la primera pregunta que probablemente debería hacerse es cuándo utilizar uno u otro. Y el mejor enfoque que se puede adoptar, el enfoque que trato de adoptar, es que si sé que voy a utilizar el estado, es decir, si sé que tendré que tener datos dinámicos en los que pueda obtener datos y actualizarlos en la página o en ese componente específico y necesito poder reaccionar a los cambios y ese tipo de cosas, entonces probablemente necesite utilizar un componente basado en clases.**
+
+**Si utilizo formularios o algo similar, entonces ese componente tiene que ser un componente basado en clases.** Si solo estoy renderizando contenido, entonces un componente funcional funciona perfectamente y por eso elegí este como ejemplo. Es una excelente manera de entender cómo deberían funcionar los dos.
+
+Por otro lado, el elemento de cartera es algo a lo que simplemente le pasaremos datos. No hará nada más que mostrar una imagen, un título, tener un enlace y ese tipo de cosas. Por lo tanto, puedes pensar en tus componentes funcionales casi como componentes tontos, y no lo digo en un sentido negativo. Solo quiero decir que no deberían tener mucha lógica.
+
+Debería ser simplemente algo que tome datos y los muestre en la página, mientras que un componente basado en clases debe tener un poco más de capacidad intelectual. Tendrá que realizar algunas operaciones, tendrá que pensar en los datos que está administrando y ese tipo de cosas.
+
