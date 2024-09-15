@@ -63,7 +63,7 @@ import ReactDOM from "react-dom";
 import { Provider } from "react-redux";
 import { createStore, applyMiddleware } from "redux";
 import { BrowserRouter } from "react-router-dom";
-import App from "./components/app";
+**import App from "./components/app"**;
 import reducers from "./reducers";
 
 const createStoreWithMiddleware = applyMiddleware()(createStore);
@@ -74,7 +74,7 @@ function main() {
   ReactDOM.render(
     <Provider store={createStoreWithMiddleware(reducers)}>
       <BrowserRouter>
-        <App />
+        **<App />**
       </BrowserRouter>
     </Provider>,
     document.querySelector(".app-wrapper")
@@ -83,3 +83,11 @@ function main() {
 
 document.addEventListener("DOMContentLoaded", main);
 ```
+
+**Lo primero que hay que recordar de nuestro fichero bootstrap.js que es el punto de inicio en la parte de programación, por lo tanto es la pieza clave y donde se importara toda nuestra lógica.**
+
+Bueno, esto significa que hay otro archivo, y de hecho, si quieres verlo, está en nuestro archivo Bootstrap aquí, esto es lo que importa la aplicación. Entonces, ves cómo estamos exportando, estamos diciendo: "Exporta la clase predeterminada de la aplicación aquí". Y luego, dentro de nuestro archivo Bootstrap, estamos diciendo: "Quiero que importes la aplicación".**
+
+**Y observe que no usamos llaves, y la razón es que, siempre que tenga una exportación predeterminada, eso significa que técnicamente puede llamarla como quiera. Simplemente está extrayendo el archivo y está tratando todo el archivo como una biblioteca, y luego puede llamarlo como quiera.**
+
+**Por lo tanto, cada vez que uses estas llaves, sería como decir: "Quiero simplemente exportar ClassApp, no el valor predeterminado". Entonces debes ser muy específico, debes colocar las llaves y debes nombrarlo.**
