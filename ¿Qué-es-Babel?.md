@@ -20,5 +20,5 @@ Entonces, **¿qué significa eso? Bueno, lo que significa es que existen todo ti
 
 **Como funciona la desestructuración**. Ahora bien, si no estás familiarizado con la desestructuración o no la recuerdas, está bien. Nos da la capacidad de tomar un objeto en JavaScript y dividirlo en variables automáticamente.**
 
-//TODO : ejemplo desestructuración
+[Desestructuración en javascript](https://github.com/toviddfrei/javascript/wiki/Javascript-destructuring)
 
