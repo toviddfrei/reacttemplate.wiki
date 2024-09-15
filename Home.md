@@ -22,7 +22,7 @@
 
 ## [Descripción general de los archivos Procfile, Readme y Server JS](https://github.com/toviddfrei/reacttemplate/wiki/Descripci%C3%B3n-general-de-los-archivos-Procfile,-Readme-y-Server-JS)
 
-## Introducción a los componentes de React
+## [Introducción a los componentes de React](https://github.com/toviddfrei/reacttemplate/wiki/Introducci%C3%B3n-a-los-componentes-de-React)
 
 ## Clase vs componentes funcionales en React
 ## Descripción general del constructor de reacción
