@@ -4,3 +4,4 @@ En esta guía, analizaremos el archivo **.babelrc**. No hay mucho en este archiv
 
 Puedes ver que **en el archivo .babelrc tenemos algunos ajustes preestablecidos y luego tenemos una matriz vacía de complementos.**
 
+![Babel](https://github.com/toviddfrei/reacttemplate/blob/main/src/components/react-file-babelrc.png)
