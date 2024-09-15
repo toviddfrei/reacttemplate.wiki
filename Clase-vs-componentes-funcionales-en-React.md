@@ -1,0 +1,31 @@
+#### Clase vs componentes funcionales en React
+
+En esta guía vamos a hablar sobre el otro componente principal, que tiene dos nombres que escucharás con bastante frecuencia. Uno es un **functional componcente y el otro es un presentational componente**. Si escuchas cualquiera de esas dos palabras, debes saber que significan exactamente lo mismo.
+
+Ahora veamos **cómo crear un componente funcional y lo llamaremos desde nuestro contenedor de cartera.** 
+
+Ahora, vamos a crear un componente funcional. Vamos a abrirlo dentro de nuestro directorio de cartera y vamos a **crear un nuevo archivo y lo llamaremos portfolio-item.js.**
+
+Ahora que tenemos eso, **comencemos a escribir este código**. Esto será muy diferente a crear un componente basado en una clase. Será mucho menos código. **Comenzará incluso desde el principio. Cuando diga "importar", simplemente importaré React, no importaré un componente.**
+
+**Ahora, estamos importando React porque lo que React va a hacer es reconocer que hay una función aquí que estamos usando y va a decir, bien, quieren usar un componente funcional. Así que todavía vamos a obtener un poco de funcionalidad de React pero no tenemos que crear y extender clases ni hacer nada por el estilo.**
+
+**Ahora, dentro de aquí, ya no tengo que tener una declaración de renderizado. Ahora puedo simplemente decir "return" y voy a poner un div aquí y diré simplemente "cartera de artículos". Y luego cerraré este div y vamos a prepararlo porque eventualmente lo vamos a poner en su propio encabezado y demás, así que diremos "etiqueta H3" y presionaremos "guardar".**
+
+```javascript
+
+// file : portfolio-item.js
+
+import React from "react";
+
+export default function() {
+    return (
+        <div>
+            <h3>Portfolio Item</h3>
+        </div>
+    );
+}
+```
+
+
+
