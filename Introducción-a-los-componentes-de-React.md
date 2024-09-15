@@ -38,4 +38,10 @@ export default class App extends Component {
 }
 ```
 
+**Primero, necesitas importar React**, y eso es algo, ya sea... y vamos a repasar que hay todo tipo de componentes diferentes, dos principales, pero hay diferentes que puedes usar, y vamos a repasar cuándo vas a querer usar cada tipo, pero sin importar lo que uses, **siempre debes asegurarte de importar React en la parte superior.**
 
+```javascript
+import React, { Component } from 'react';
+```
+
+**Entonces, lo que estamos haciendo es decir: "Quiero que mires dentro del directorio de módulos del nodo, quiero que tomes React y luego, quiero importar la biblioteca de React y, en este caso, también queremos importar el componente"**.
