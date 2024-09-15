@@ -12,7 +12,7 @@
 
 ## [Descripción general del papel de Webpack en React](https://github.com/toviddfrei/reacttemplate/wiki/Descripci%C3%B3n-general-del-papel-de-Webpack-en-React)
 
-## ¿Qué es Babel?
+## [¿Qué es Babel?](https://github.com/toviddfrei/reacttemplate/blob/main/src/components/react-file-babelrc.png)
 
 ## Cómo anular los puertos del servidor en React
 ## Descripción general del archivo package.json en una aplicación React
