@@ -101,3 +101,29 @@ A veces, notarás que **solo importamos React, otras veces importamos React y Co
 **Volviendo al file app.js**
 
 **Entonces, eso es lo que tenemos, no hay muchos elementos que necesites para tener un componente. Si estás usando un componente de clase, necesitas tener este método de render aquí, y como puedes ver, esta es una función. Entonces, estamos diciendo "render" y luego no estamos pasando ningún argumento, y luego, dentro de render tienes que tener una declaración de retorno, y esta declaración de retorno es lo que devuelve lo que se muestra en la página.**
+
+**Vamos a crear nuestro primer componente**
+
+Crearemos el **file portfolio-container.js** tras crear un directorio portfolio dentro de nuestro directorio components, la organización de la estructura como arquitectura de nuestra aplicación es fundamental.
+
+```javascript
+
+// file : portfolio-container.js
+
+import React, { Component } from "react";
+
+export default class PortfolioContainer extends Component {
+    render() {
+        return (
+            <div>
+                <h2>Portfolio items go here...</h2>
+            </div>
+        );
+    }
+}
+```
+
+Y si haces referencia a la función anterior, lo que hacemos ahora es que necesitamos tener un método de renderizado. Si estás usando un componente basado en clases, siempre necesitarás tener un método de renderizado. Entonces, diré "render" y luego, dentro del renderizado, voy a devolver y pasas "return", normalmente tu proceso le pasará este tipo de paréntesis.
+
+Entonces, voy a decir, regresa aquí, y ahora **podemos poner lo que se verá como código HTML, en realidad es JavaScript. Y hay un nombre específico para eso, se llama JSX, y esa es una de las herramientas que usarás mucho en este curso. Por ahora, puedes pensar en ello como HTML, y vamos a tener una guía completa dedicada a JSX.**
+
