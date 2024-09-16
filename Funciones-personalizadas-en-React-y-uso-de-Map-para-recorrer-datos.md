@@ -21,3 +21,41 @@ PortfolioItems() {
     })
 }
 ```
+
+Tal como hemos comentado el complemento portfolio-item es importado por portfolio-container.
+
+```javascript
+import React, { Component } from "react";
+
+import PortfolioItem from "./portfolio-item";
+
+export default class PortfolioContainer extends Component {
+    constructor (){
+        super();
+
+        console.log('Hola');
+    }
+
+    PortfolioItems (){
+        const data = ["Hitachi", "Cos", "Sico", "Mrw-Alzira", "Ibañez"];
+
+        return data.map( item => {
+            return <PortfolioItem title={item} url={"google.com"}/>
+        })
+    }
+
+    render() {
+        return (
+            <div>
+                <h2>Portfolio items go here Update...</h2>
+
+                <this.PortfolioItems />
+            </div>
+        );
+    }
+}
+```
+
+**Y voy a decir this.portfolioItems y como es una función que queremos llamar de inmediato, asegúrate de agregar los paréntesis al final y pulsa Guardar. Y ahora, si vuelves y cambias aquí, puedes ver que todavía tenemos tres elementos. Por lo tanto, se ha repetido cada uno de esos tres.**
+
+**Pero eso es, en pocas palabras, cómo puedes crear una función personalizada, cómo puedes iterar sobre los datos para crear una colección y luego cómo puedes llamarla desde un método de renderizado.**
