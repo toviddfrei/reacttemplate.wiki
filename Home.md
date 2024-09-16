@@ -26,7 +26,8 @@
 
 ## [Clase vs componentes funcionales en React](https://github.com/toviddfrei/reacttemplate/wiki/Clase-vs-componentes-funcionales-en-React)
 
-## Descripción general del constructor de reacción
+## [Descripción general del constructor de React](https://github.com/toviddfrei/reacttemplate/wiki/Descripci%C3%B3n-general-del-constructor-de-reacci%C3%B3)
+
 ## Funciones personalizadas en React y uso de Map para recorrer datos
 ## Descripción general de los accesorios en React
 ## Cómo funciona JSX en React
