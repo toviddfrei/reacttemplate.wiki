@@ -42,4 +42,13 @@ export default class PortfolioContainer extends Component {
     }
 }
 ```
+Pero habrá un pequeño error aquí, así que voy a volver aquí y pueden ver que dice "Error al compilar". Y afortunadamente, nos da prácticamente la solución en el mensaje de error. Dice "SyntaxError:**falta la llamada super() en el constructor".**
 
+```javascript
+    constructor (){
+        super();
+
+        console.log('Hola');
+    }
+
+```
